@@ -224,22 +224,36 @@ Além da DoD geral do projeto, esta sprint está concluída quando:
 
 ---
 
-## Sprint Review (a preencher ao final)
+## Sprint Review
 
-**Data da Review:** _______________
+**Data da Review:** 28/04/2026
 
 **O que foi entregue:**
+- TASK-001 — Repositório configurado, Scrum Board, Milestones, Labels, Issues, Wiki
+- TASK-002 — Backend FastAPI rodando com conexão MySQL e Swagger funcionando
+- TASK-003 — Frontend React com Vite, Tailwind CSS e Axios configurados
+- US-001 — Login com e-mail e senha funcionando com JWT e bcrypt
+- US-002 — Logout com limpeza de token e redirecionamento
+- US-003 — Perfis e permissões populados no banco, incluídos no token JWT e exibidos no dashboard
+- US-027 — Tela de unidades com listagem, cadastro e inativação funcionando
 
-**O que não foi entregue e por quê:**
+**O que não foi entregue:**
+Todas as stories planejadas foram entregues.
 
 **Demo:**
+Sistema funcionando localmente com fluxo completo: login → dashboard → unidades → cadastro → inativação → logout.
 
----
-
-## Sprint Retrospectiva (a preencher ao final)
+## Sprint Retrospectiva
 
 **O que funcionou bem:**
+- Documentação planejada antes do código acelerou as decisões técnicas
+- FastAPI com Swagger facilitou muito o teste dos endpoints
+- Tailwind CSS agilizou a construção das interfaces
 
 **O que pode melhorar:**
+- Setup do ambiente Windows tomou mais tempo do que o esperado
+- Erros de encoding no MySQL com caracteres especiais precisam ser corrigidos
 
 **Ação para a próxima sprint:**
+- Corrigir encoding do MySQL antes de iniciar novos inserts
+- Começar a Sprint 2 com o ambiente já configurado — sem overhead de setup
