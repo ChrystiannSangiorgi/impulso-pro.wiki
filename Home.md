@@ -9,7 +9,7 @@ Bem-vindo à Wiki do projeto Impulso Pro.
 | [Project Charter](Project-Charter) | Visão, escopo, stakeholders e critérios de sucesso |
 | [Product Backlog](Product-Backlog) | 29 User Stories priorizadas com MoSCoW |
 | [Definition of Done](Definition-of-Done) | Critérios de qualidade para conclusão de stories |
-| [Sprint 01 — Planejamento](Sprint-01-Planejamento) | Objetivo, sprint backlog e tasks detalhadas |
+| [Sprint 01 — Planejamento](Sprint‐01‐Planejamento) | Objetivo, sprint backlog e tasks detalhadas |
 | [Sprint 02 — Planejamento](https://github.com/ChrystiannSangiorgi/impulso-pro/wiki/Sprint-02-Planejamento) | Objetivo, sprint backlog e tasks detalhadas |
 
 ## Sprints
