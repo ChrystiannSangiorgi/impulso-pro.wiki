@@ -16,7 +16,7 @@ Bem-vindo à Wiki do projeto Impulso Pro.
 
 | Sprint | Objetivo | Status |
 |--------|----------|--------|
-| [Sprint 01](Sprint‐01‐Planejamento) | Fundação — Auth + Unidades | 🔄 Concluido |
+| [Sprint 01](Sprint‐01‐Planejamento) | Fundação — Auth + Unidades | ✅ Concluída |
 | [Sprint 02](Sprint‐02‐Planejamento) | Colaboradores e Importação | 🔄 Em andamento |
 | Sprint 03 | Treinamentos e Trilhas | ⏳ Planejada |
 | Sprint 04 | Sessões e Presença | ⏳ Planejada |
